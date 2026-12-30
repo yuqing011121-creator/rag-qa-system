@@ -1,0 +1,13 @@
+﻿mode,chunk_size,top_k,retriever_rank,rerank_rank,top3
+notebook,512,10,3,4,bert.pdf p4 (0.3937); attention_is_all_you_need.pdf p2 (0.1573); bert.pdf p1 (-0.2905)
+notebook,512,20,3,4,bert.pdf p4 (0.3937); attention_is_all_you_need.pdf p2 (0.1573); bert.pdf p1 (-0.2905)
+notebook,512,40,3,4,bert.pdf p4 (0.3937); attention_is_all_you_need.pdf p2 (0.1573); bert.pdf p1 (-0.2905)
+notebook,256,10,2,9,bert.pdf p1 (-0.2905); bert.pdf p4 (-1.8891); bert.pdf p4 (-2.7096)
+notebook,256,20,2,16,bert.pdf p1 (-0.2905); bert.pdf p4 (-1.8891); attention_is_all_you_need.pdf p5 (-2.5215)
+notebook,256,40,2,24,bert.pdf p1 (-0.2905); bert.pdf p4 (-1.8891); attention_is_all_you_need.pdf p5 (-2.3412)
+no_path,512,10,3,6,bert.pdf p4 (0.8989); attention_is_all_you_need.pdf p2 (0.4401); bert.pdf p4 (0.4245)
+no_path,512,20,3,7,bert.pdf p4 (0.8989); attention_is_all_you_need.pdf p2 (0.4401); bert.pdf p4 (0.4245)
+no_path,512,40,3,11,bert.pdf p4 (0.8989); attention_is_all_you_need.pdf p2 (0.4401); bert.pdf p4 (0.4245)
+no_path,256,10,3,8,attention_is_all_you_need.pdf p2 (0.3892); attention_is_all_you_need.pdf p2 (0.2888); bert.pdf p4 (-1.7895)
+no_path,256,20,3,13,attention_is_all_you_need.pdf p2 (0.3892); attention_is_all_you_need.pdf p2 (0.2888); attention_is_all_you_need.pdf p5 (-1.0643)
+no_path,256,40,3,18,attention_is_all_you_need.pdf p2 (0.3892); attention_is_all_you_need.pdf p2 (0.2888); attention_is_all_you_need.pdf p5 (-1.0643)
